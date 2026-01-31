@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GhostShield 2.0</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <div class="dashboard">
+        <h1>GhostShield 2.0</h1>
+        <p>Privacy & Anonymity Toolkit</p>
+
+        <div class="buttons">
+            <button id="macBtn">Randomize MAC</button>
+            <button id="dnsBtn">Secure DNS</button>
+            <button id="logsBtn">Clean Logs</button>
+            <button id="identityBtn">Randomize Hostname</button>
+            <button id="torStartBtn">Start Tor</button>
+            <button id="torStopBtn">Stop Tor</button>
+        </div>
+
+        <div id="status">
+            <h2>Status:</h2>
+            <pre id="statusOutput">Loading...</pre>
+        </div>
+
+        <!-- Extra fun features -->
+        <div id="console" style="background:#0d1b3a;color:#00f;padding:10px;height:150px;overflow:auto;font-family:monospace;margin-top:10px;"></div>
+        <div id="ipDisplay" style="font-family:monospace;color:#0af;margin-top:10px;">0.0.0.0</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

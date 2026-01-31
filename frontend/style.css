@@ -1,0 +1,118 @@
+/* Global styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Dark background image or plain black */
+    background-color: #000; /* fallback */
+    background-image: url(https://images.unsplash.com/photo-1729554608003-5ec8be42da1d?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D); /* optional */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #fff;
+}
+
+/* Dark overlay for readability */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* slightly darker overlay */
+    z-index: -1;
+}
+
+/* Dashboard panel */
+.dashboard {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(15, 15, 15, 0.9); /* darker panel */
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+/* Heading */
+.dashboard h1 {
+    margin-bottom: 5px;
+    font-size: 2.5em;
+    color: #e0e0e0; /* light grey */
+}
+
+/* Subtitle */
+.dashboard p {
+    margin-bottom: 20px;
+    color: #aaa; /* softer grey */
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Buttons style */
+button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 10px;
+    background: #111; /* dark button */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    background: #222; /* slightly lighter on hover */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Status panel */
+#status {
+    text-align: left;
+    background-color: rgba(25, 25, 25, 0.8);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#statusOutput {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    color: #ccc; /* soft grey for text */
+}
+.status-update {
+    animation: glow 1s ease-in-out;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 0 #0ff; }
+    50% { text-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
+    100% { text-shadow: 0 0 0 #0ff; }
+}
+
+
+body::before {
+    content: "";
+    position: fixed;
+    top:0; left:0; right:0; bottom:0;
+    background: linear-gradient(45deg, rgba(0,255,255,0.1), rgba(255,0,255,0.1));
+    z-index: -1;
+    animation: moveGradient 10s linear infinite;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0 0; }
+    100% { background-position: 100% 100%; }
+}
+
